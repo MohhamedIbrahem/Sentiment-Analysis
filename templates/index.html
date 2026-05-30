@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentiment Analysis API</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <h1>Sentiment Analysis</h1>
+                <div class="health-badge">
+                    <span class="pulse"></span>
+                    Model Online
+                </div>
+            </div>
+            <p class="subtitle">Powered by HuggingFace RoBERTa</p>
+        </header>
+
+        <main>
+            <div class="glass-card">
+                <div class="examples-section">
+                    <p class="examples-title">Try an example:</p>
+                    <div class="example-buttons">
+                        <button class="example-btn" onclick="fillExample('This product is absolutely amazing! I highly recommend it.')">Amazing</button>
+                        <button class="example-btn" onclick="fillExample('It\'s okay, nothing special but it gets the job done.')">Neutral</button>
+                        <button class="example-btn" onclick="fillExample('This is terrible. Worst purchase I have ever made.')">Terrible</button>
+                    </div>
+                </div>
+
+                <div class="input-section">
+                    <textarea id="text-input" placeholder="Enter text to analyze..."></textarea>
+                    <div id="error-message" class="error-message hidden">Please enter text to analyze</div>
+                </div>
+
+                <button id="analyze-btn" onclick="analyzeSentiment()">
+                    <span class="btn-text">Analyze Sentiment</span>
+                    <span class="btn-loading hidden">Analyzing sentiment... ⏳</span>
+                </button>
+            </div>
+
+            <div id="results-container" class="glass-card results-hidden">
+                <div class="dominant-sentiment-wrapper">
+                    <h2 id="dominant-sentiment">😊 Positive Sentiment</h2>
+                    <p id="confidence-score">Confidence: 97.2%</p>
+                </div>
+
+                <div class="progress-section">
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span class="label">Positive</span>
+                            <span class="percentage" id="pos-pct">0%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar pos-bar" id="pos-bar"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span class="label">Neutral</span>
+                            <span class="percentage" id="neu-pct">0%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar neu-bar" id="neu-bar"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span class="label">Negative</span>
+                            <span class="percentage" id="neg-pct">0%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar neg-bar" id="neg-bar"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

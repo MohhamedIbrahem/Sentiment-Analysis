@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*~
+
+# Environments
+venv/
+env/
+.venv/
+ai_env/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Models and Data (Large files)
+roberta_model/
+Reviews.csv/
+*.csv
+*.zip
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
