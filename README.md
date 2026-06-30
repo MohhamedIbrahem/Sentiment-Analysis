@@ -79,3 +79,4 @@ You can also visit **[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)** 
 - **Dominant Sentiment Detection**: Automatically highlights the most confident sentiment (😊 Positive, 😐 Neutral, 😞 Negative).
 - **Confidence Breakdown**: Animated progress bars showing the exact percentage score for each category.
 - **Premium UI**: Dark mode, interactive elements, animated loading states, and API health indicators.
+"# Sentiment-Analysis" 
